@@ -14,6 +14,14 @@ key, or move funds.
 
 Data provided by CoinGecko.
 
+## Screenshots
+
+![Project layout](assets/demo-1-project-layout.jpg)
+
+![Comparable tokens and "Why it moved" section of a generated memo](assets/demo-2-comparables-why-it-moved.jpg)
+
+![How the CoinGecko API is used](assets/demo-3-coingecko-api-usage.jpg)
+
 ## Quick start
 
 ```bash
